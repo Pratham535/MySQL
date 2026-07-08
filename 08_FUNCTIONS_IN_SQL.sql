@@ -1,0 +1,70 @@
+USE SENIOR;
+
+-- CREATE TABLE employee (
+--     emp_id INT AUTO_INCREMENT PRIMARY KEY,   -- Primary Key
+--     first_name VARCHAR(50) NOT NULL,         -- First Name (cannot be NULL)
+--     last_name VARCHAR(50) NOT NULL,          -- Last Name
+--     email VARCHAR(100) UNIQUE,               -- Email must be unique
+--     mobile VARCHAR(15) UNIQUE,               -- Mobile number (stored as string)
+--     date_joined DATE DEFAULT (CURRENT_DATE)  -- Joining date with default value
+-- );
+
+-- INSERT INTO employee (first_name, last_name, email, mobile, date_joined) VALUES
+-- ('Rahul', 'Sharma', 'rahul.sharma@gmail.com', '9876543210', '2023-06-15'),
+-- ('Priya', 'Verma', 'priya.verma@gmail.com', '9123456780', '2022-11-20'),
+-- ('Amit', 'Singh', 'amit.singh@gmail.com', '9988776655', '2024-01-10'),
+-- ('Neha', 'Gupta', 'neha.gupta@gmail.com', '9090909090', '2021-09-05'),
+-- ('Karan', 'Mehta', 'karan.mehta@gmail.com', '8888888888', '2023-03-25'),
+-- ('Rohit', 'Yadav', 'rohit.yadav@gmail.com', '9777777777', '2022-07-19'),
+-- ('Sneha', 'Kapoor', 'sneha.kapoor@gmail.com', '9666666666', '2023-12-01'),
+-- ('Vikas', 'Mishra', 'vikas.mishra@gmail.com', '9555555555', '2020-05-30'),
+-- ('Anjali', 'Jain', 'anjali.jain@gmail.com', '9444444444', '2021-08-14'),
+-- ('Manish', 'Agarwal', 'manish.agarwal@gmail.com', '9333333333', '2022-02-11'),
+-- ('Pooja', 'Bansal', 'pooja.bansal@gmail.com', '9222222222', '2023-09-09'),
+-- ('Deepak', 'Chauhan', 'deepak.chauhan@gmail.com', '9111111111', '2020-11-23'),
+-- ('Ritika', 'Saxena', 'ritika.saxena@gmail.com', '9000000000', '2024-02-18'),
+-- ('Suresh', 'Patel', 'suresh.patel@gmail.com', '9898989898', '2021-04-07'),
+-- ('Kavita', 'Reddy', 'kavita.reddy@gmail.com', '9787878787', '2022-10-29'),
+-- ('Arjun', 'Nair', 'arjun.nair@gmail.com', '9676767676', '2023-01-16'),
+-- ('Meena', 'Iyer', 'meena.iyer@gmail.com', '9565656565', '2020-06-21'),
+-- ('Nikhil', 'Das', 'nikhil.das@gmail.com', '9454545454', '2021-12-12'),
+-- ('Swati', 'Kulkarni', 'swati.kulkarni@gmail.com', '9343434343', '2023-07-03'),
+-- ('Tarun', 'Malhotra', 'tarun.malhotra@gmail.com', '9232323232', '2022-05-27');
+
+-- SELECT * FROM employee;
+-- SELECT CONCAT(first_name," ",last_name) AS Name FROM employee; -- You can join two strings like that 
+-- SELECT first_name, length(first_name) AS len FROM employee; -- Now this function will give you the length of the string in sql 
+-- SELECT DATEDIFF(NOW(),date_joined) AS Days FROM employee; -- This function show the difference between two dates, and show the result in days
+-- SELECT ROUND(DATEDIFF(NOW(),date_joined)/365,2) AS Years FROM employee; -- You can also use function inside a function just like here 
+
+-- Comprehensive List of Useful MySQL Functions
+
+-- Function	Description	Example Usage
+-- CONCAT()	Combine multiple strings	CONCAT('A', 'B') → 'AB'
+-- LENGTH()	Length of a string (in bytes)	LENGTH('Hi') → 2
+-- CHAR_LENGTH()	Number of characters in a string	CHAR_LENGTH('हिंदी') → 5
+-- LOWER()	Convert string to lowercase	LOWER('MySQL') → mysql
+-- UPPER()	Convert string to uppercase	UPPER('hello') → HELLO
+-- REPLACE()	Replace part of a string	REPLACE('abc', 'b', 'x') → axc
+-- TRIM()	Remove leading/trailing spaces	TRIM('  hello  ') → hello
+-- NOW()	Current date and time	NOW()
+-- CURDATE()	Current date only	CURDATE()
+-- CURTIME()	Current time only	CURTIME()
+-- DATE()	Extract date from datetime	DATE(NOW())
+-- MONTHNAME()	Get month name from date	MONTHNAME('2025-05-03') → May
+-- YEAR()	Extract year from date	YEAR(NOW())
+-- DAY()	Extract day of month	DAY('2025-05-03') → 3
+-- DATEDIFF()	Days between two dates	DATEDIFF('2025-06-01', '2025-05-01')
+-- ROUND()	Round to decimal places	ROUND(5.678, 2) → 5.68
+-- FLOOR()	Round down to nearest whole number	FLOOR(5.9) → 5
+-- CEIL()	Round up to nearest whole number	CEIL(5.1) → 6
+-- ABS()	Absolute value	ABS(-10) → 10
+-- MOD()	Get remainder	MOD(10, 3) → 1
+-- RAND()	Random decimal between 0 and 1	RAND()
+-- IFNULL()	Replace NULL with a default value	IFNULL(NULL, 'N/A') → N/A
+-- COALESCE()	Return first non-NULL value in a list	COALESCE(NULL, '', 'Hello') → ''
+-- COUNT()	Count rows	COUNT(*)
+-- AVG()	Average of a numeric column	AVG(score)
+-- SUM()	Total sum of values	SUM(score)
+-- MIN()	Smallest value	MIN(score)
+-- MAX()	Largest value	MAX(score)
